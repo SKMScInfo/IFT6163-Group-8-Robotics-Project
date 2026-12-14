@@ -1,5 +1,5 @@
 # IFT6163-Group-8-Robotics-Project
-Compairson of IL, MBRL and SLAM with traditional planning
+Comparison of IL, MBRL and SLAM with traditional planning
 
 The steps to setup ROS2 and Gazebo :- https://medium.com/@shubhjain_007/installing-ros2-humble-gazebo-on-mac-m1-m2-m3-silicon-853e0737dcc8
 
